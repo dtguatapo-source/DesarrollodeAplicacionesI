@@ -1,0 +1,87 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe6f0, #ffd6e7);
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas:
+        "datos perfil"
+        "datos formacion"
+        "datos experiencia"
+        "datos habilidades"
+        "datos idiomas";
+    gap: 20px;
+    padding: 30px;
+}
+
+
+
+section {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(255, 105, 180, 0.2);
+    transition: transform 0.2s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    margin-top: 0;
+    color: #d63384;
+}
+
+.datos {
+    grid-area: datos;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.datos img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #ff69b4;
+}
+
+.perfil { grid-area: perfil; }
+.formacion { grid-area: formacion; }
+.experiencia { grid-area: experiencia; }
+.habilidades { grid-area: habilidades; }
+.idiomas { grid-area: idiomas; }
+
+.lista-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.item {
+    background: #ffb6d9;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "Datos"
+            "perfil"
+            "formacion"
+            "experiencia"
+            "habilidades"
+            "idiomas";
+    }
+}
